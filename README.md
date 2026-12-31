@@ -23,6 +23,12 @@ On the Digits dataset, the custom softmax classifier reached **95.28% test accur
 
 We also compared regularization strengths and inspected misclassified images alongside the learned class weights.
 
+## Digits · Softmax classifier
+
+![Test set confusion matrix](results/confusion-matrix.png)
+
+The model correctly classified 343 of 360 test images. Its most frequent mistake was predicting 1 for a handwritten 8.
+
 ## Run the notebook
 
 The notebook uses the Diabetes, Breast Cancer, Digits and Iris datasets bundled with scikit-learn. Results above come from the original coursework run. Run cells in order to regenerate plots and outputs.
