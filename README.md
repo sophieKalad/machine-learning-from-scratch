@@ -1,6 +1,6 @@
 # Machine learning from scratch
 
-*Team coursework · Python, NumPy, scikit-learn*
+*Python · NumPy · scikit-learn · Team project*
 
 How closely can a custom optimizer reproduce a library model? We implemented linear and ridge regression, logistic regression, softmax classification, and support vector machines. We used reference models to check both predictions and the optimization process.
 
@@ -31,7 +31,7 @@ The model correctly classified 343 of 360 test images. Its most frequent mistake
 
 ## Run the notebook
 
-The notebook uses the Diabetes, Breast Cancer, Digits and Iris datasets bundled with scikit-learn. Results above come from the original coursework run. Run cells in order to regenerate plots and outputs.
+The notebook uses the Diabetes, Breast Cancer, Digits and Iris datasets bundled with scikit-learn. The reported results come from the original notebook run. Run cells in order to regenerate plots and outputs.
 
     python -m pip install -r requirements.txt
     jupyter lab experiments.ipynb
